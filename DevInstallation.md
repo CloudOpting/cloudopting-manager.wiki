@@ -22,9 +22,11 @@ cp /home/gioppo/Downloads/bcprov-ext-jdk15on-152.jar /etc/alternatives/java_sdk/
 
 `nano /etc/alternatives/java_sdk/jre/lib/security/java.security`
 
-`Locate the “security.provider” section. Keep security.provider.1=sun.security.provider.Sun
- Locate “security.provider.2″ and make that “security.provider.3″. Do this for all the remaining “security.provider.n” values.
- Set “security.provider.2″ to org.bouncycastle.jce.provider.BouncyCastleProvider
+`Locate the “security.provider” section. 
+Keep security.provider.1=sun.security.provider.Sun
+Locate “security.provider.2″ and make that “security.provider.3″. 
+Do this for all the remaining “security.provider.n” values.
+Set “security.provider.2″ to org.bouncycastle.jce.provider.BouncyCastleProvider
 security.provider.2=org.bouncycastle.jce.provider.BouncyCastleProvider`
 
 ## Install STS
