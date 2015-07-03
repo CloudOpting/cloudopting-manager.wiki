@@ -37,6 +37,7 @@ gpgcheck=0`
 `ls -lat /var/run/docker.sock`   
 `chown root:gioppo /var/run/docker.sock`   
 `ls -lat /var/run/docker.sock`
+`nano /etc/selinux/config`
 
 ### Prepare puppet
 `rpm -ivh https://yum.puppetlabs.com/puppetlabs-release-el-7.noarch.rpm`   
