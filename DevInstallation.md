@@ -24,16 +24,12 @@ Than install the epel repo and install some package to better work with VirtualB
 ### Prepare the Docker environment
 `nano /etc/yum.repos.d/virt7-testing.repo`
 Write the following content:
-`[virt7-testing]
+`[virt7-testing]  
+name=virt7-testing  
+baseurl=http://cbs.centos.org/repos/virt7-testing/x86_64/os/  
+enabled=1  
+gpgcheck=0`
 
-name=virt7-testing
-
-baseurl=http://cbs.centos.org/repos/virt7-testing/x86_64/os/
-
-enabled=1
-
-gpgcheck=0
-`
 `yum install docker`
 `systemctl enable docker`
 `systemctl start docker`
