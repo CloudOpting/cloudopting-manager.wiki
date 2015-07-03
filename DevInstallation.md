@@ -8,7 +8,7 @@ If needed set the proxy for the yum
 `nano /etc/yum.conf`
 Than update  
 `yum update`  
-`reboot`
+`reboot`   
 Than install the epel repo and install some package to better work with VirtualBox
 `yum install epel-release`  
 `yum groupinstall "Development Tools"`  
@@ -33,6 +33,16 @@ gpgcheck=0`
 `yum install docker`
 `systemctl enable docker`
 `systemctl start docker`
+
+`ls -lat /var/run/docker.sock`   
+`chown root:gioppo /var/run/docker.sock`   
+`ls -lat /var/run/docker.sock`
+
+### Prepare puppet
+`rpm -ivh https://yum.puppetlabs.com/puppetlabs-release-el-7.noarch.rpm`   
+`yum install puppet`   
+`gem install r10k`   
+
 
 Prepare the CloudOpting folders:
 `mkdir /cloudOptingData`  
