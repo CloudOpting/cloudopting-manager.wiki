@@ -6,4 +6,4 @@ As seen in the picture below the main actors are the:
 * CloudOpting owner: the subject that operates the CloudOpting's catalogue
 * CloudOpting Catalogue: a website based on the CloudOpting platform
 
-![Cloudopting relationships](http:)
+![Cloudopting relationships](https://github.com/CloudOpting/cloudopting-manager/raw/master/documentation/Cloudopting_relationships.png)
