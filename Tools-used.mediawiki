@@ -2,19 +2,19 @@ Here is a list of the open source components used in the project
 {|
 ! Component !! Version !! Usage !!Licence 
 |-
-| Spring Boot || 1.2 || Compiled || Apache License 2.0
+| Spring Boot || 1.2.3 || Compiled || Apache License 2.0
 |-
-| JClouds || 1.2 || Compiled || Apache License 2.0
+| JClouds || 1.9.0 || Compiled || Apache License 2.0
 |-
-| Activiti || 1.2 || Compiled || Apache License 2.0
+| Activiti || 5.18.0 || Compiled || Apache License 2.0
 |-
-| JackRabbit || 1.2 || Compiled || Apache License 2.0
+| JackRabbit || 2.10.1 || Compiled || Apache License 2.0
 |-
-| Freemarker || 1.2 || Compiled || Apache License 2.0
+| Freemarker || 2.3.22 || Compiled || Apache License 2.0
 |-
 | JGraphT || 0.9.1 || Compiled || GNU Lesser General Public License (LGPL) 2.1
 |-
-| Docker || 1.2 || Redistributed || Apache License 2.0
+| Docker || 1.9.0 || Redistributed || Apache License 2.0
 |-
 | Docker Registry || 1.2 || Redistributed || Apache License 2.0
 |-
@@ -22,7 +22,7 @@ Here is a list of the open source components used in the project
 |-
 | Docker Compose || 1.2 || Redistributed || Apache License 2.0
 |-
-| Puppet || 1.2 || Redistributed || Apache License 2.0
+| Puppet || 3.6 || Redistributed || Apache License 2.0
 |-
 | AngularJS || 1.2 || Included || MIT License
 |-
