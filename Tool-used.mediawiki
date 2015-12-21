@@ -1,44 +1,44 @@
 Here is a list of the open source components used in the project
 {|
-| Component || Licence 
+! Component !! Licence 
 |-
-| String Boot || Licence 
+| Spring Boot || Apache License 2.0
 |-
-| JClouds || Licence 
+| JClouds || Apache License 2.0
 |-
-| Activiti || Licence 
+| Activiti || Apache License 2.0
 |-
-| JackRabbit || Licence 
+| JackRabbit || Apache License 2.0
 |-
-| Freemarker || Licence 
+| Freemarker || Apache License 2.0
 |-
-| JGraphP || Licence 
+| JGraphT || GNU Lesser General Public License (LGPL) 2.1
 |-
-| Docker || Licence 
+| Docker || Apache License 2.0
 |-
-| Docker Registry || Licence 
+| Docker Registry || Apache License 2.0
 |-
-| Docker Swarm || Licence 
+| Docker Swarm || Apache License 2.0
 |-
-| Docker Compose || Licence 
+| Docker Compose || Apache License 2.0
 |-
-| Puppet || Licence 
+| Puppet || Apache License 2.0
 |-
-| AngulaJS || Licence 
+| AngularJS || MIT License
 |-
-| Bootstrap || Licence 
+| Bootstrap || MIT License
 |-
-| angular-schema-form || Licence 
+| angular-schema-form || MIT License
 |-
-| CycloscapeJS || Licence 
+| CytoscapeJS || GNU LESSER GENERAL PUBLIC LICENSE Version 3
 |-
-| FluentD || Licence 
+| FluentD || Apache License 2.0
 |-
-| Zabbix || Licence 
+| Zabbix || GNU General Public License (GPL) version 2
 |-
-| ElasticSearch || Licence 
+| ElasticSearch || Apache License 2.0
 |-
-| Kibana || Licence 
+| Kibana || Apache License 2.0
 |-
 
 |}
