@@ -1,44 +1,44 @@
 Here is a list of the open source components used in the project
 {|
-! Component !! Licence 
+! Component !! Usage !!Licence 
 |-
-| Spring Boot || Apache License 2.0
+| Spring Boot || Compiled || Apache License 2.0
 |-
-| JClouds || Apache License 2.0
+| JClouds || Compiled || Apache License 2.0
 |-
-| Activiti || Apache License 2.0
+| Activiti || Compiled || Apache License 2.0
 |-
-| JackRabbit || Apache License 2.0
+| JackRabbit || Compiled || Apache License 2.0
 |-
-| Freemarker || Apache License 2.0
+| Freemarker || Compiled || Apache License 2.0
 |-
-| JGraphT || GNU Lesser General Public License (LGPL) 2.1
+| JGraphT || Compiled || GNU Lesser General Public License (LGPL) 2.1
 |-
-| Docker || Apache License 2.0
+| Docker || Redistributed || Apache License 2.0
 |-
-| Docker Registry || Apache License 2.0
+| Docker Registry || Redistributed || Apache License 2.0
 |-
-| Docker Swarm || Apache License 2.0
+| Docker Swarm || Redistributed || Apache License 2.0
 |-
-| Docker Compose || Apache License 2.0
+| Docker Compose || Redistributed || Apache License 2.0
 |-
-| Puppet || Apache License 2.0
+| Puppet || Redistributed || Apache License 2.0
 |-
-| AngularJS || MIT License
+| AngularJS || Included || MIT License
 |-
-| Bootstrap || MIT License
+| Bootstrap || Included || MIT License
 |-
-| angular-schema-form || MIT License
+| angular-schema-form || Included || MIT License
 |-
-| CytoscapeJS || GNU LESSER GENERAL PUBLIC LICENSE Version 3
+| CytoscapeJS || Included || GNU LESSER GENERAL PUBLIC LICENSE Version 3
 |-
-| FluentD || Apache License 2.0
+| FluentD || Redistributed || Apache License 2.0
 |-
-| Zabbix || GNU General Public License (GPL) version 2
+| Zabbix || Redistributed || GNU General Public License (GPL) version 2
 |-
-| ElasticSearch || Apache License 2.0
+| ElasticSearch || Redistributed || Apache License 2.0
 |-
-| Kibana || Apache License 2.0
+| Kibana || Redistributed || Apache License 2.0
 |-
 
 |}
