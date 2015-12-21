@@ -1,44 +1,44 @@
 Here is a list of the open source components used in the project
 {|
-! Component !! Usage !!Licence 
+! Component !! Version !! Usage !!Licence 
 |-
-| Spring Boot || Compiled || Apache License 2.0
+| Spring Boot || 1.2 || Compiled || Apache License 2.0
 |-
-| JClouds || Compiled || Apache License 2.0
+| JClouds || 1.2 || Compiled || Apache License 2.0
 |-
-| Activiti || Compiled || Apache License 2.0
+| Activiti || 1.2 || Compiled || Apache License 2.0
 |-
-| JackRabbit || Compiled || Apache License 2.0
+| JackRabbit || 1.2 || Compiled || Apache License 2.0
 |-
-| Freemarker || Compiled || Apache License 2.0
+| Freemarker || 1.2 || Compiled || Apache License 2.0
 |-
-| JGraphT || Compiled || GNU Lesser General Public License (LGPL) 2.1
+| JGraphT || 0.9.1 || Compiled || GNU Lesser General Public License (LGPL) 2.1
 |-
-| Docker || Redistributed || Apache License 2.0
+| Docker || 1.2 || Redistributed || Apache License 2.0
 |-
-| Docker Registry || Redistributed || Apache License 2.0
+| Docker Registry || 1.2 || Redistributed || Apache License 2.0
 |-
-| Docker Swarm || Redistributed || Apache License 2.0
+| Docker Swarm || 1.2 || Redistributed || Apache License 2.0
 |-
-| Docker Compose || Redistributed || Apache License 2.0
+| Docker Compose || 1.2 || Redistributed || Apache License 2.0
 |-
-| Puppet || Redistributed || Apache License 2.0
+| Puppet || 1.2 || Redistributed || Apache License 2.0
 |-
-| AngularJS || Included || MIT License
+| AngularJS || 1.2 || Included || MIT License
 |-
-| Bootstrap || Included || MIT License
+| Bootstrap || 1.2 || Included || MIT License
 |-
-| angular-schema-form || Included || MIT License
+| angular-schema-form || 1.2 || Included || MIT License
 |-
-| CytoscapeJS || Included || GNU LESSER GENERAL PUBLIC LICENSE Version 3
+| CytoscapeJS || 1.2 || Included || GNU LESSER GENERAL PUBLIC LICENSE Version 3
 |-
-| FluentD || Redistributed || Apache License 2.0
+| FluentD || 1.2 || Redistributed || Apache License 2.0
 |-
-| Zabbix || Redistributed || GNU General Public License (GPL) version 2
+| Zabbix || 2.4 || Redistributed || GNU General Public License (GPL) version 2
 |-
-| ElasticSearch || Redistributed || Apache License 2.0
+| ElasticSearch || 1.2 || Redistributed || Apache License 2.0
 |-
-| Kibana || Redistributed || Apache License 2.0
+| Kibana || 1.2 || Redistributed || Apache License 2.0
 |-
 
 |}
