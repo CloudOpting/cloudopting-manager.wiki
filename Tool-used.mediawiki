@@ -1,0 +1,44 @@
+Here is a list of the open source components used in the project
+{|
+| Component || Licence 
+|-
+| String Boot || Licence 
+|-
+| JClouds || Licence 
+|-
+| Activiti || Licence 
+|-
+| JackRabbit || Licence 
+|-
+| Freemarker || Licence 
+|-
+| JGraphP || Licence 
+|-
+| Docker || Licence 
+|-
+| Docker Registry || Licence 
+|-
+| Docker Swarm || Licence 
+|-
+| Docker Compose || Licence 
+|-
+| Puppet || Licence 
+|-
+| AngulaJS || Licence 
+|-
+| Bootstrap || Licence 
+|-
+| angular-schema-form || Licence 
+|-
+| CycloscapeJS || Licence 
+|-
+| FluentD || Licence 
+|-
+| Zabbix || Licence 
+|-
+| ElasticSearch || Licence 
+|-
+| Kibana || Licence 
+|-
+
+|}
