@@ -28,6 +28,8 @@ Here is a list of the open source components used in the project
 |-
 | Bootstrap || 1.2 || Included || MIT License
 |-
+| MorrisJS || 0.5.1 || Included || Simplified BSD License
+|-
 | angular-schema-form || 1.2 || Included || MIT License
 |-
 | CytoscapeJS || 1.2 || Included || GNU LESSER GENERAL PUBLIC LICENSE Version 3
