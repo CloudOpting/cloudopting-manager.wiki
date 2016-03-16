@@ -136,3 +136,44 @@ docker logs logger
 expected output is the logs from the testfluentd container
 
 Now you can apply this test to your CloudOpting container to be sure that you are logging the results you want out of it.
+
+## Configuring the zabbix angent on a CloudOpting host
+Be sure to have installed the zabbix repo
+```
+nano /etc/yum.repos.d/zabbix.repo 
+[zabbix]
+name=Zabbix Official Repository - $basearch
+baseurl=http://repo.zabbix.com/zabbix/2.4/rhel/7/$basearch/
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-ZABBIX
+```
+Edit the zabbix configuration setting the keys with the listed values
+```
+nano /etc/zabbix/zabbix_agentd.conf
+...
+LogFile=/var/log/zabbix/zabbix_agentd.log
+...
+EnableRemoteCommands=1
+...
+Server=cloudoptingmaster.cloudopen.csipiemonte.it,84.240.187.3,172.16.1.63
+...
+ListenIP=0.0.0.0
+...
+ServerActive=cloudoptingmaster.cloudopen.csipiemonte.it
+...
+Hostname=here_you_have_to_write_the_fqdn_of_your_host
+...
+LoadModulePath=/usr/local/lib/zabbix/agent
+...
+LoadModule=zabbix_module_docker.so
+```
+Get the module for monitoring Docker containers
+```
+wget https://drone.io/github.com/jangaraj/Zabbix-Docker-Monitoring/files/zabbix24/src/modules/zabbix_module_docker/zabbix_module_docker.so
+usermod -aG docker zabbix
+mkdir /usr/local/lib/zabbix
+mkdir /usr/local/lib/zabbix/agent
+mv zabbix_module_docker.so /usr/local/lib/zabbix/agent/zabbix_module_docker.so
+systemctl restart zabbix-agent
+```
