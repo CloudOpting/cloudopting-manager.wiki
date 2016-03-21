@@ -187,8 +187,8 @@ unpack the files in a folde of your choice, place yourself in that folder and ex
 ```
 r10k puppetfile install
 ```
-This will create all the needed puppet files for your application in a new folder inside your working directory.
-Than you need to read from the  'docker-compose' file the names of the expected image name that it will look for, since this whould have been the name of the image that the orchestrator would have used you need to use the same to make use of the compose file later so execute:
+This will create all the needed puppet files for your application in a new folder inside your working directory.      
+Than you need to read from the  _**docker-compose**_ file the names of the expected image name that it will look for, since this would have been the name of the image that the orchestrator would have used you need to use the same to make use of the compose file later so execute in the exampler in the compose file you read that the image will be _**cloudopting/csi_webdk**_ you will have to build the image using the _webdk.dockerfile_ with the following command:
 ```
 docker build -t cloudopting/csi_webdk -f webdk.dockerfile .
 ```
