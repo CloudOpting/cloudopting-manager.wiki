@@ -177,3 +177,18 @@ mkdir /usr/local/lib/zabbix/agent
 mv zabbix_module_docker.so /usr/local/lib/zabbix/agent/zabbix_module_docker.so
 systemctl restart zabbix-agent
 ```
+
+## Testing the content of the zip file produced by the orchestrator
+The orchestrator will generate a set of files (puppet manifests + Dockerfiles) that are used in the orchestrator to to its work automatically.
+
+To test them in dev environment these following steps need to be done:
+
+unpack the files in a folde of your choice, place yourself in that folder and execute:
+```
+r10k puppetfile install
+```
+This will create all the needed puppet files for your application in a new folder inside your working directory.
+Than you need to read from the  'docker-compose' file the names of the expected image name that it will look for, since this whould have been the name of the image that the orchestrator would have used you need to use the same to make use of the compose file later so execute:
+```
+docker build -t cloudopting/csi_webdk -f webdk.dockerfile .
+```
