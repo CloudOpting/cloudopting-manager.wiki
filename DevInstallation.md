@@ -194,6 +194,9 @@ docker build -t cloudopting/csi_webdk -f webdk.dockerfile .
 ```
 # Firewall
 To open the zabbix ports on firewalld:
+
 firewall-cmd --zone=public --add-port=10050/tcp --permanent
+
 firewall-cmd --zone=public --add-port=10051/tcp --permanent
+
 firewall-cmd --reload
