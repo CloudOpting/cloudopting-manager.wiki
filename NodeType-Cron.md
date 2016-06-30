@@ -37,3 +37,22 @@ Here you can see the content of the file [__cron.xml__](https://github.com/Cloud
 	</Properties>
 </ArtifactTemplate>
 ```
+
+In the file [__CloudOptingTypes.xsd__](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Types/CloudOptingTypes.xsd) we can find the types **tCronProperties** and **CronProperties** defined:
+```xml
+	<xs:complexType name="tCronProperties">
+		<xs:sequence>
+			<xs:element name="installed">
+				<xs:complexType>
+					<xs:simpleContent>
+						<xs:extension base="xs:boolean">
+							<xs:attribute name="title" fixed="Have to install?"></xs:attribute>
+							<xs:attribute name="formtype" fixed="boolean"></xs:attribute>
+						</xs:extension>
+					</xs:simpleContent>
+				</xs:complexType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="CronProperties" type="tCronProperties" />
+```
