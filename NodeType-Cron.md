@@ -56,3 +56,12 @@ In the file [__CloudOptingTypes.xsd__](https://github.com/CloudOpting/cloudoptin
 	</xs:complexType>
 	<xs:element name="CronProperties" type="tCronProperties" />
 ```
+
+
+The defined params have to match with the puppetfile [__CronPT.ftl__](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Templates/CronPT.ftl)
+```puppet
+class{'cron':
+<#if installed?has_content>package_ensure => 'installed',</#if>
+ 
+}
+```
