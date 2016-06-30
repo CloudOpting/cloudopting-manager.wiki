@@ -125,3 +125,17 @@ In the file [__CloudOptingTypes.xsd__](https://github.com/CloudOpting/cloudoptin
 	</xs:complexType>
 	<xs:element name="CronJobProperties" type="tCronJobProperties" />
 ```
+
+The defined params have to match with the puppetfile [__CronJobPT.ftl__](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Templates/CronJobPT.ftl)
+```puppet
+cron::job { '<#if name?has_content>${name}</#if>':
+  <#if minute?has_content>minute => '${minute}',</#if>
+  <#if hour?has_content>hour => '${hour}',</#if>
+  <#if date?has_content>date => '${date}',</#if>
+  <#if month?has_content>month => '${month}',</#if>
+  <#if weekday?has_content>weekday => '${weekday}',</#if>
+  <#if user?has_content>user => '${user}',</#if>
+  <#if command?has_content>command => '${command}',</#if>
+  <#if environment?has_content>environment => ${environment},</#if>
+}
+```
