@@ -25,3 +25,54 @@ Here you can see the content of the file [__mongodbdb.xml__](https://github.com/
 	</ArtifactReferences>
 </ArtifactTemplate>
 ```
+
+
+
+In the file [__CloudOptingTypes.xsd__](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Types/CloudOptingTypes.xsd) we can find the types **tMongoDBDatabaseProperties** and **MongoDBDatabaseProperties** defined:
+```xml
+	<xs:complexType name="tMongoDBDatabaseProperties">
+		<xs:sequence>
+			<xs:element name="password">
+				<xs:complexType>
+					<xs:simpleContent>
+						<xs:extension base="xs:string">
+							<xs:attribute name="title" fixed="DB password"></xs:attribute>
+							<xs:attribute name="formtype" fixed="string"></xs:attribute>
+						</xs:extension>
+					</xs:simpleContent>
+				</xs:complexType>
+			</xs:element>
+			<xs:element name="user">
+				<xs:complexType>
+					<xs:simpleContent>
+						<xs:extension base="xs:string">
+							<xs:attribute name="title" fixed="DB user"></xs:attribute>
+							<xs:attribute name="formtype" fixed="string"></xs:attribute>
+						</xs:extension>
+					</xs:simpleContent>
+				</xs:complexType>
+			</xs:element>
+			<xs:element name="dbname">
+				<xs:complexType>
+					<xs:simpleContent>
+						<xs:extension base="xs:string">
+							<xs:attribute name="title" fixed="DB name"></xs:attribute>
+							<xs:attribute name="formtype" fixed="string"></xs:attribute>
+						</xs:extension>
+					</xs:simpleContent>
+				</xs:complexType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="MongoDBDatabaseProperties" type="tMongoDBDatabaseProperties" />
+```
+
+
+The defined params have to match with the puppetfile [__MongoDBDatabasePT.ftl__](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Templates/MongoDBDatabasePT.ftl)
+```puppet
+mongodb_database { '<#if dbname?has_content>${dbname}</#if>':
+      <#if user?has_content>user    => '${user}',</#if>
+      <#if password?has_content>password => ${password},</#if>
+      require => Class['mongodb::server']
+}
+```
