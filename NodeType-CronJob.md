@@ -139,3 +139,6 @@ cron::job { '<#if name?has_content>${name}</#if>':
   <#if environment?has_content>environment => ${environment},</#if>
 }
 ```
+
+With this nodetype what we can see on the TOSCA IDE is the following: 
+![image](https://cloud.githubusercontent.com/assets/10829055/16652140/bb4b66a0-4448-11e6-9236-7bbb0b448210.png)
