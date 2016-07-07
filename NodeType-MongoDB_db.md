@@ -76,3 +76,6 @@ mongodb_database { '<#if dbname?has_content>${dbname}</#if>':
       require => Class['mongodb::server']
 }
 ```
+
+With this nodetype what we can see on the TOSCA IDE is the following: 
+![image](https://cloud.githubusercontent.com/assets/10829055/16652190/207f13b4-4449-11e6-9ade-bd02e2b32373.png)
