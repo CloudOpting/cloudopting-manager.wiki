@@ -65,3 +65,7 @@ class{'cron':
  
 }
 ```
+
+With this nodetype what we can see on the TOSCA IDE is the following:
+![image](https://cloud.githubusercontent.com/assets/10829055/16652101/7cfdef3a-4448-11e6-9aa5-a0d03ad6168e.png)
+
