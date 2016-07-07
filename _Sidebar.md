@@ -15,6 +15,7 @@
         - [__Liferay__](https://github.com/CloudOpting/cloudopting-manager/wiki/NodeType-Liferay)
         - [__MongoDB__](https://github.com/CloudOpting/cloudopting-manager/wiki/NodeType-MongoDB)
         - [__MongoDB_db__](https://github.com/CloudOpting/cloudopting-manager/wiki/NodeType-MongoDB_db)
+        - [__MongoDB_dataload__](https://github.com/CloudOpting/cloudopting-manager/wiki/NodeType-MongoDB_dataload)
         - [__MySQLDB__](https://github.com/CloudOpting/cloudopting-manager/wiki/NodeType-MySQLDB)
         - [__MySQL__](https://github.com/CloudOpting/cloudopting-manager/wiki/NodeType-MySQL)
         - [__Package__](https://github.com/CloudOpting/cloudopting-manager/wiki/NodeType-Package)
