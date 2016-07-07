@@ -107,3 +107,6 @@ class { '::mongodb::server':
 ${childTemplate}
 </#foreach>
 ```
+
+With this nodetype what we can see on the TOSCA IDE is the following: 
+![image](https://cloud.githubusercontent.com/assets/10829055/16652157/e69cb7dc-4448-11e6-8c28-abdeda3ed27d.png)
