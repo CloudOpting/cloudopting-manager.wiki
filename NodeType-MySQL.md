@@ -39,7 +39,7 @@ Here you can see the content of file **[mysql.xml](https://github.com/CloudOptin
 </ArtifactTemplate>
 ```
 
-In the file **[CloudOptingTypes.xsd]**(https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Types/CloudOptingTypes.xsd) we can find the types **tMySQLProperties** and **MySQLProperties** defined:
+In the file **[CloudOptingTypes.xsd](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Types/CloudOptingTypes.xsd)** we can find the types **tMySQLProperties** and **MySQLProperties** defined:
 ```xml
 	<xs:complexType name="tMySQLProperties">
 		<xs:sequence>
@@ -78,7 +78,7 @@ In the file **[CloudOptingTypes.xsd]**(https://github.com/CloudOpting/cloudoptin
 	</xs:complexType>
 ```
 
-The defined params have to match with the puppetfile **[MySQLPT.ftl]**(https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/toscaTemplate/Templates/MySQLPT.ftl)
+The defined params have to match with the puppetfile **[MySQLPT.ftl](https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/toscaTemplate/Templates/MySQLPT.ftl)**
 ```puppet
 class { 'mysql::server':
   <#if root_password?has_content>root_password => '${root_password}',</#if>
