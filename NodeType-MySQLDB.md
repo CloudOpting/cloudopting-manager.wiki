@@ -96,10 +96,19 @@ In the file **[CloudOptingTypes.xsd](https://github.com/CloudOpting/cloudopting-
 
 The defined params have to match with the puppetfile **[MySQLDBPT.ftl](https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/toscaTemplate/Templates/MySQLDBPT.ftl)**
 ```puppet
-class { 'mysql::server':
-  <#if root_password?has_content>root_password => '${root_password}',</#if>
-  <#if remove_defaul_account?has_content>remove_defaul_account => '${remove_defaul_account}',</#if>
-  <#if package_ensure?has_content>package_ensure => '${package_ensure}',</#if>
+mysql::db { '<#if dbname?has_content>${dbname}</#if>':
+  user     => '<#if user?has_content>${user}</#if>',
+  password => '<#if password?has_content>${password}</#if>',
+  host     => '<#if host?has_content>${host}</#if>',
+  grant    => ['SELECT', 'UPDATE'],
+}
+mysql::db { "<#if dbname?has_content>${dbname}</#if>_${fqdn}":
+  user     => '<#if user?has_content>${user}</#if>',
+  password => '<#if password?has_content>${password}</#if>',
+  dbname   => '<#if dbname?has_content>${dbname}</#if>',
+  host     => $::fqdn,
+  grant    => ['SELECT', 'UPDATE'],
+  tag      => $domain,
 }
 
 <#foreach childTemplate in childtemplates>
