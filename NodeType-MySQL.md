@@ -78,7 +78,7 @@ In the file [CloudOptingTypes.xsd](https://github.com/CloudOpting/cloudopting-ma
 	</xs:complexType>
 ```
 
-The defined params have to match with the puppetfile [MySQLPT.ftl](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Templates/MySQLPT.ftl)
+The defined params have to match with the puppetfile [MySQLPT.ftl](https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/toscaTemplate/Templates/MySQLPT.ftl)
 
 With this nodetype what we can see on the TOSCA IDE is the following:
 ![MySQL TOSCA IDE form](https://raw.githubusercontent.com/CloudOpting/cloudopting-manager/master/documentation/MySQL.png)
