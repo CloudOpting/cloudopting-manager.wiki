@@ -1,4 +1,4 @@
-Here you can see the content of file **[mysql.xml]**(https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/types/mysql.xml) explained:
+Here you can see the content of file **[mysql.xml](https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/types/mysql.xml)** explained:
 
 ```xml
 <NodeType name="MySQL" shape="ellipse" color="#ffffff" image="mysql.png">
