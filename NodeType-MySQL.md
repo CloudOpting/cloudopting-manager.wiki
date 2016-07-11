@@ -1,4 +1,4 @@
-Documentation for MySQL documentation
+Here you can see the content of file [mysql.xml](https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/types/mysql.xml) explained:
 
 ```xml
 <NodeType name="MySQL" shape="ellipse" color="#ffffff" image="mysql.png">
@@ -38,3 +38,47 @@ Documentation for MySQL documentation
 	</Properties>
 </ArtifactTemplate>
 ```
+
+In the file [CloudOptingTypes.xsd](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Types/CloudOptingTypes.xsd) we can find the types tMySQLProperties and MySQLProperties defined:
+```xml
+	<xs:complexType name="tMySQLProperties">
+		<xs:sequence>
+			<xs:element name="root_password">
+				<xs:complexType>
+					<xs:simpleContent>
+						<xs:extension base="xs:string">
+							<xs:attribute name="title" fixed="MySQL Root DB password"></xs:attribute>
+							<xs:attribute name="formtype" fixed="string"></xs:attribute>
+						</xs:extension>
+					</xs:simpleContent>
+				</xs:complexType>
+			</xs:element>
+			<xs:element name="remove_defaul_account">
+				<xs:complexType>
+					<xs:simpleContent>
+						<xs:extension base="xs:boolean">
+							<xs:attribute name="title" fixed="Remove default account?"></xs:attribute>
+							<xs:attribute name="formtype" fixed="boolean"></xs:attribute>
+						</xs:extension>
+					</xs:simpleContent>
+				</xs:complexType>
+			</xs:element>
+			<xs:element name="package_ensure">
+				<xs:complexType>
+					<xs:simpleContent>
+						<xs:extension base="xs:string">
+							<xs:attribute name="title"
+								fixed="MySQL version ('present', 'absent','x.y.z')"></xs:attribute>
+							<xs:attribute name="formtype" fixed="string"></xs:attribute>
+						</xs:extension>
+					</xs:simpleContent>
+				</xs:complexType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+```
+
+The defined params have to match with the puppetfile [MySQLPT.ftl](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Templates/MySQLPT.ftl)
+
+With this nodetype what we can see on the TOSCA IDE is the following:
+![MySQL TOSCA IDE form](https://raw.githubusercontent.com/CloudOpting/cloudopting-manager/master/documentation/MySQL.png)
