@@ -1,4 +1,4 @@
-Here you can see the content of file [mysql.xml](https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/types/mysql.xml) explained:
+Here you can see the content of file **[mysql.xml]**(https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/types/mysql.xml) explained:
 
 ```xml
 <NodeType name="MySQL" shape="ellipse" color="#ffffff" image="mysql.png">
@@ -39,7 +39,7 @@ Here you can see the content of file [mysql.xml](https://github.com/CloudOpting/
 </ArtifactTemplate>
 ```
 
-In the file [CloudOptingTypes.xsd](https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Types/CloudOptingTypes.xsd) we can find the types tMySQLProperties and MySQLProperties defined:
+In the file **[CloudOptingTypes.xsd]**(https://github.com/CloudOpting/cloudopting-manager/blob/e6abb8707d041b15d6193171b0461aea8e6ca95f/rest-component/src/main/resources/toscaTemplate/Types/CloudOptingTypes.xsd) we can find the types **tMySQLProperties** and **MySQLProperties** defined:
 ```xml
 	<xs:complexType name="tMySQLProperties">
 		<xs:sequence>
@@ -78,7 +78,18 @@ In the file [CloudOptingTypes.xsd](https://github.com/CloudOpting/cloudopting-ma
 	</xs:complexType>
 ```
 
-The defined params have to match with the puppetfile [MySQLPT.ftl](https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/toscaTemplate/Templates/MySQLPT.ftl)
+The defined params have to match with the puppetfile **[MySQLPT.ftl]**(https://github.com/CloudOpting/cloudopting-manager/blob/master/rest-component/src/main/resources/toscaTemplate/Templates/MySQLPT.ftl)
+```puppet
+class { 'mysql::server':
+  <#if root_password?has_content>root_password => '${root_password}',</#if>
+  <#if remove_defaul_account?has_content>remove_defaul_account => '${remove_defaul_account}',</#if>
+  <#if package_ensure?has_content>package_ensure => '${package_ensure}',</#if>
+}
+
+<#foreach childTemplate in childtemplates>
+${childTemplate}
+</#foreach>
+```
 
 With this nodetype what we can see on the TOSCA IDE is the following:
 ![MySQL TOSCA IDE form](https://raw.githubusercontent.com/CloudOpting/cloudopting-manager/master/documentation/MySQL.png)
