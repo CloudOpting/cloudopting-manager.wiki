@@ -2,7 +2,7 @@ Here is a list of the open source components used in the project
 {|
 ! Component !! Version !! Usage !!Licence 
 |-
-| Spring Boot || 1.2.3 || Compiled || Apache License 2.0
+| Spring Boot || 1.3.2.RELEASE || Compiled || Apache License 2.0
 |-
 | JClouds || 1.9.0 || Compiled || Apache License 2.0
 |-
