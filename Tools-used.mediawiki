@@ -14,7 +14,7 @@ Here is a list of the open source components used in the project
 |-
 | JGraphT || 0.9.1 || Compiled || GNU Lesser General Public License (LGPL) 2.1
 |-
-| Docker || 1.9.0 || Redistributed || Apache License 2.0
+| Docker || from 1.8.2-el7.centos to 1.10.3 || Redistributed || Apache License 2.0
 |-
 | Docker Registry || 1.2 || Redistributed || Apache License 2.0
 |-
